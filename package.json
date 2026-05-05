@@ -1,0 +1,26 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "This is React App",
+  "homepage": "https://github.com/Neha1494/Namaste_React-EP1-code#readme",
+  "bugs": {
+    "url": "https://github.com/Neha1494/Namaste_React-EP1-code/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neha1494/Namaste_React-EP1-code.git"
+  },
+  "license": "ISC",
+  "author": "Neha Rakhasiya",
+  "type": "commonjs",
+  "scripts": {
+    "test": "Jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
