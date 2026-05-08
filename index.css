@@ -1,12 +1,21 @@
-#header{
+header{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-#ul{
+ul{
     display: flex;
     li{
         padding: 0 20px;
         display: flex;
+    }
+}
+h1{
+    color:red;
+}
+footer{
+    p{
+        font-size: 14px;
+        text-align: center;
     }
 }

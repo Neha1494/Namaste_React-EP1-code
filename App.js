@@ -1,34 +1,53 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-// create Header
-const header = React.createElement(
-  "div", {id: "header", key: "header"}, [React.createElement(
-    "div", {id: "logo", key: "logo"}, "LOGO"),
-    React.createElement("nav", {id:"nav", key: "nav"}, 
-      [React.createElement("ul", {id:"ul", key:"ul"},
-        [React.createElement("li", {key:"home"}, "Home"),
-         React.createElement("li", {key:"about"}, "About"),
-         React.createElement("li", {key:"contact"}, "contact") 
-        ]
-      )]
-    )
-  ]
+
+const Header = () => (
+  <header>
+    <div className="logo">logo</div>
+    <nav className="nav">
+      <ul>
+        <li>
+          <a href="#">Home</a>
+        </li>
+        <li>
+          <a href="#">About</a>
+        </li>
+        <li>
+          <a href="#">contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
 );
 
-// body
+const Body = () => (
+  <div className="wrapper">
+    <h1>This is React EP 3</h1>
+    <p>In this ep 3 learnd about JSX components and babel. which is very useful.</p>
+  </div>
+)
 
-const body = React.createElement(
-  "div",{id:"body", key:"body"}, [React.createElement(
-    "h1", {id:"h1", key:"h1"}, "This is Main React App"),
-    React.createElement("p", {id: "content", key: "content"}, "this is practice react app with involed header body footer in create element structure.")
-  ]
+const Footer = () => (
+  <footer>
+    <p>Copyright@ from Neha.</p>
+  </footer>
+)
+
+const name = "Neha";
+
+const Card = () => (
+  <div className="card">
+    {name}
+  </div>
 );
-
-// Footer
-
-const footer = React.createElement("p", {id:"copyright", key: "copyright"}, "copyright by Neha");
-
-const appLayout = React.createElement("div", {id:"app", key:"app"}, header, body, footer);
+const App = () => (
+  <div id="app">
+  <Header />
+  <Body />
+  <Footer />
+  <Card />
+  </div>
+)
 
 const root = createRoot(document.getElementById("root"));
-root.render(appLayout)
+root.render(<App />);
