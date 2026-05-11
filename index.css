@@ -1,21 +1,60 @@
-header{
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+.header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-shadow: 0px 0px 11px 0px #00000082;
+    img{
+        width: 70px;
+    }
+    .nav-items{
+        ul{
+            display: flex;
+            li{
+                list-style: none;
+                padding: 0 15px;
+            }
+        }
+    }
 }
-ul{
+.res-card{
+    
+    img{
+        width: 230px;
+        height: 200px;
+        border-radius: 16px;
+        object-fit: cover;
+    }
+    .res-details{
+        margin: 10px 0 0 10px;
+        line-height: 25px;
+        h3{
+            width: 200px;
+  white-space: nowrap; 
+ overflow: hidden;         
+  text-overflow: ellipsis;
+        }
+        h4{
+            width: 200px;
+  white-space: nowrap; 
+ overflow: hidden;         
+  text-overflow: ellipsis;
+  font-weight: 400;
+        }
+    }
+}
+.res-container{
     display: flex;
-    li{
-        padding: 0 20px;
-        display: flex;
-    }
-}
-h1{
-    color:red;
-}
-footer{
-    p{
-        font-size: 14px;
-        text-align: center;
-    }
+    width: 100%;
+    flex-wrap:wrap;
+    gap:15px;
+    margin:15px;
 }
