@@ -1,44 +1,3 @@
-import React from "react";
-import { createRoot } from "react-dom/client";
-
-// Food Ordering App
-
-const Header = () => {
-  return(
-    <div className="header">
-      <div className="logo">
-        <img src="https://img.magnific.com/premium-vector/logo-food-company-that-says-sun-sun-sunflower_917213-253424.jpg" alt="logo"></img>
-      </div>
-      <nav className="nav-items">
-        <ul>
-          <li>Home</li>
-          <li>About</li>
-          <li>Contact Us</li>
-          <li>cart</li>
-        </ul>
-      </nav>
-    </div>
-  )
-}
-
-const RestaurantCard = (props) => {
-  const { resData } = props;
-  const{ cloudinaryImageId,name,cuisines,avgRating,sla = {} } = resData?.card.info || {};
-  const {slaString} = sla; 
-  return(
-    <div className="res-card">
-      <img className="res-logo" 
-      src={"https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/" + cloudinaryImageId}/>
-      <div className="res-details">
-      <h3>{name}</h3>
-      <h4>{cuisines.join(", ")}</h4>
-      <p>{avgRating}</p>
-      <p>{slaString}</p>
-      </div>
-    </div>
-  )
-}
-
 const resObj = [
         {
           "card": {
@@ -1018,25 +977,4 @@ const resObj = [
     
       ]
 
-const Body = () => {
-  return(
-    <div className="wrapper">
-      <div className="res-container">
-        {resObj.map((restaurant) =>
-         (<RestaurantCard key={restaurant.card.info.id} resData={restaurant}/>))}
-      </div>
-    </div>
-  )
-}
-
-const AppLayout = () => {
-  return(
-  <>
-    <Header />
-    <Body />
-  </>
-  )
-}
-
-const root = createRoot(document.getElementById("root"));
-root.render(<AppLayout />);
+export default resObj;

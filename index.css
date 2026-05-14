@@ -56,5 +56,13 @@ body {
     width: 100%;
     flex-wrap:wrap;
     gap:15px;
+    
+}
+.wrapper{
     margin:15px;
+    .btn{
+        margin-bottom: 15px;
+        padding: 5px 10px;
+        cursor: pointer;
+    }
 }
