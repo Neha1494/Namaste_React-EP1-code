@@ -18,9 +18,14 @@ body {
     .nav-items{
         ul{
             display: flex;
+            align-items: center;
             li{
                 list-style: none;
                 padding: 0 15px;
+            }
+            .login-btn{
+                padding: 5px 15px;
+                cursor: pointer;
             }
         }
     }
